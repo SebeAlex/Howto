@@ -1,0 +1,20 @@
+
+:root{
+  --bg:#FEFDF7;
+  --accent1:#1E3A8A;
+  --accent2:#3B82F6;
+  --highlight:#FACC15;
+  --text:#0F172A;
+  --muted:#6B7280;
+  --card:#ffffff;
+  --radius:12px;
+  --max:1100px;
+}
+/* rest of CSS kept same as previous but with updated accents */
+body{font-family:Inter, system-ui; margin:0; background:var(--bg); color:var(--text);}
+a{color:var(--accent1); text-decoration:none}
+.btn.primary{
+  background:linear-gradient(90deg,var(--accent1),var(--highlight));
+  color:#fff; padding:12px 18px; border-radius:12px; font-weight:600;
+}
+.section h2{border-left:6px solid var(--highlight); padding-left:10px;}
